@@ -20,8 +20,8 @@ COPY scripts/ ./scripts/
 
 RUN npm run build
 
-EXPOSE 8080
-EXPOSE 443
 EXPOSE 80
+EXPOSE 443
+EXPOSE 8080
 
 CMD ["npm", "start"]
